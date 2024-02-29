@@ -3,4 +3,4 @@
 
 ## Rules
 - <a href="https://github.com/Ewha-Recipe/Recipe_FE/wiki/Commit-Message">Commit Message</a>
-- <a href="https://github.com/Ewha-Recipe/Recipe_FE/wiki/">PR(Pull Request) Message</a>
+- <a href="https://github.com/Ewha-Recipe/Recipe_FE/wiki/PR(Pull-Request)-Message">PR Message</a>
