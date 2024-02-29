@@ -32,33 +32,3 @@ style : 코드 스타일 혹은 포맷 등에 관한 커밋
 refactor :  코드 리팩토링에 대한 커밋
 test : 테스트 코드 수정에 대한 커밋
 ```
-
-
-
-# PR(Pull Request) Message
-
-
-**Task Summary (required)** 👏<br>
-Shorten your work.
-
-
-**Changes (required)** 🎶<br>
-List the changes.
-
-
-**Changes made (*required)** 🗝️
-- [ ] Bug Fix (fix)
-- [ ] New Features (feat)
-- [ ] Test (test)
-- [ ] Document modification (docs)
-- [ ] Refactoring (refactor)
-- [ ] Styling (style)
-- [ ] ETC, No production code change (chore)
-- [ ] Build task and Dependency management (build)
-
-
-
-**Screenshot** 📷<br>
-
-**Reference** 👍
-
