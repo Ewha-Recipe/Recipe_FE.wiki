@@ -4,14 +4,12 @@
 
 
 > 이화여자대학교 중앙컴퓨터동아리 ECC에서 2024.01.14 ~ 2024.02.24까지 6주간 진행된 프로젝트입니다.
->    
 
-# 📍 Demo
-<a href="https://ewha-recipe.vercel.app" target="_blank">Click here</a> to see our website.
+- <a href="https://ewha-recipe.vercel.app" target="_blank">Ewha Recipe 웹사이트 둘러보기🎀</a>
 
   <br>
 
-# 🔎 Links
+# 🗝️ Links
 - 디자인 기획이 궁금하시다면 -> <a href="https://www.figma.com/file/ABoPKv9z7KWaqAIe554qZ1/Ewha-Recipe?type=design&node-id=51%3A1572&mode=design&t=ASfu8RLv3J00lVUy-1" target="_blank">Ewha Recipe Figma</a>
 - API 명세서가 궁금하시다면 -> <a href="https://tender-pony-75c.notion.site/b3d60e9dfa9d4ba2b81d16a9fe0f1048?v=aab65c5ea9ed4c62bbc1ad0700286e52&pvs=4" target="_blank">Ewha Recipe API Docs</a>
 - 팀의 다양한 기록이 궁금하시다면 -> <a href="https://tender-pony-75c.notion.site/2-7069d5013f584beb8c091f019924b54c?pvs=4" target="_blank">Ewha Recipe Notion</a>
