@@ -1,12 +1,12 @@
-### **Task Summary (required)** 👏<br>
+**Task Summary (required)** 👏<br>
 Shorten your work.
 
 
-### **Changes (required)** 🎶<br>
+**Changes (required)** 🎶<br>
 List the changes.
 
 
-### **Changes made (*required)** 🗝️
+**Changes made (*required)** 🗝️
 - [ ] Bug Fix (fix)
 - [ ] New Features (feat)
 - [ ] Test (test)
@@ -18,7 +18,7 @@ List the changes.
 
 
 
-### **Screenshot** 📷<br>
+**Screenshot** 📷<br>
 
-### **Reference** 👍
+**Reference** 👍
 
