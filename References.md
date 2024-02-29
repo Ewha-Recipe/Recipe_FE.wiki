@@ -14,3 +14,4 @@
 - <a href="https://so-so.dev/react/import-react-from-react">그 많던 import React from ‘react’는 어디로 갔을까</a>
 - <a href="https://velog.io/@phraqe/Sekkison20-Spring%EC%84%9C%EB%B2%84-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0MySql-Spring">Spring 서버 배포하기</a>
 - <a href="https://wwlee94.github.io/category/blog/aws-eb-deploy/">AWS Elastic Beanstalk로 서버 배포 하기</a>
+- <a href="https://velog.io/@c-jeongyyun/React-Eslint-%EA%B4%80%EB%A0%A8-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0">Eslint 관련 오류 해결하기</a>
