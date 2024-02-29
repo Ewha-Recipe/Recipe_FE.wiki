@@ -1,2 +1,5 @@
-# 🍙 Home
+## 🍙 Home
 <a href="https://github.com/Ewha-Recipe/Recipe_FE/wiki/%F0%9F%8D%99-Home">Home</a>
+
+## Rules
+Rules
